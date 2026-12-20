@@ -1,4 +1,4 @@
-# VOLATILITY
+# VOLATILITY (QUANT)
 
  # ◦ Pipeline:
  Quotes to implied vols, then per-expiry SVI fits, butterfly and calendar arbitrage checks, and a Dupire local-vol surface.
